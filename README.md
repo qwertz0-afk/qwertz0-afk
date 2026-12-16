@@ -44,6 +44,7 @@
 [![TikTok](https://img.shields.io/badge/TikTok-qwertz__05-0f0c29?style=for-the-badge&logo=tiktok&logoColor=white)](https://tiktok.com/@qwertz_05)
 [![Discord](https://img.shields.io/badge/Discord-Message_me-0f0c29?style=for-the-badge&logo=discord&logoColor=5865F2)](https://discord.com/users/1066394549716529345)
 [![Reddit](https://img.shields.io/badge/Reddit-qwertz--afk-0f0c29?style=for-the-badge&logo=reddit&logoColor=FF4500)](https://reddit.com/user/qwertz-afk)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/qwertzzzzz/)
 
 </div>
 
