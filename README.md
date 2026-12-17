@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=rect&height=170&color=0:0d1117,100:2e1065&text=qwertz&fontColor=e9e5ff&fontSize=42&fontAlign=8&fontAlignY=42&desc=developer%20from%20morocco&descSize=15&descAlign=8&descAlignY=62" width="100%" alt="qwertz" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=170&color=0:0d1117,100:2e1065&text=qwertz&fontColor=e9e5ff&fontSize=42&fontAlign=15&fontAlignY=42&desc=developer%20from%20morocco&descSize=15&descAlign=15&descAlignY=62" width="100%" alt="qwertz" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1200&color=A78BFA&width=435&height=30&vCenter=true&lines=Python+%26+web+development;Building+small+tools+that+work;Learning+how+computers+really+work;Aiming+to+build+something+big" alt="typing intro" />
 
