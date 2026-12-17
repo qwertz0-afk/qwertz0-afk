@@ -1,55 +1,21 @@
-<!-- Banner -->
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&height=170&color=0:0d1117,100:2e1065&text=qwertz&fontColor=e9e5ff&fontSize=42&fontAlign=8&fontAlignY=42&desc=developer%20from%20morocco&descSize=15&descAlign=8&descAlignY=62" width="100%" alt="qwertz" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=240&section=header&text=Hey%2C%20I'm%20qwertz&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Code%20%E2%80%A2%20Build%20%E2%80%A2%20Learn&descAlignY=58&descSize=18" width="100%" alt="banner"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1200&color=A78BFA&width=435&height=30&vCenter=true&lines=Python+%26+web+development;Building+small+tools+that+work;Learning+how+computers+really+work;Aiming+to+build+something+big" alt="typing intro" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=520&lines=Chronically+online;Occasionally+productive" alt="typing"/>
+I’m a developer from Morocco. I mostly work with Python and web technologies, and I enjoy building small, useful tools. One day, I want to build something big.
 
-</div>
+**stack**
 
----
+<img src="https://skillicons.dev/icons?i=py,js,html,css,nodejs,c,cpp,git,arduino&theme=dark" alt="stack" />
 
-## 👋 About me
+**interests**
 
-- 💻 I like building small tools, apps and experiments
-- ⚙️ Comfortable from low-level (C/C++) to web (JS/Node)
-- 🌱 Always learning something new
+operating systems · cybersecurity · AI · robotics · electronics · mathematics · physics
 
----
+**find me**
 
-## 🛠️ Skills
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/JavaScript-0f0c29?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
-<img src="https://img.shields.io/badge/HTML5-0f0c29?style=for-the-badge&logo=html5&logoColor=E34F26" />
-<img src="https://img.shields.io/badge/CSS3-0f0c29?style=for-the-badge&logo=css3&logoColor=1572B6" />
-<img src="https://img.shields.io/badge/C-0f0c29?style=for-the-badge&logo=c&logoColor=A8B9CC" />
-<img src="https://img.shields.io/badge/C++-0f0c29?style=for-the-badge&logo=cplusplus&logoColor=00599C" />
-<img src="https://img.shields.io/badge/Node.js-0f0c29?style=for-the-badge&logo=nodedotjs&logoColor=339933" />
-<img src="https://img.shields.io/badge/Python-0f0c29?style=for-the-badge&logo=python&logoColor=3776AB" />
-<img src="https://img.shields.io/badge/Git-0f0c29?style=for-the-badge&logo=git&logoColor=F05032" />
-<img src="https://img.shields.io/badge/Arduino-0f0c29?style=for-the-badge&logo=arduino&logoColor=00979D" />
-
-</div>
-
----
-
-## 🌐 Find me
-
-<div align="center">
-
-[![X](https://img.shields.io/badge/X-@qwertzbyte-0f0c29?style=for-the-badge&logo=x&logoColor=white)](https://x.com/qwertzbyte)
-[![Instagram](https://img.shields.io/badge/Instagram-itzqwertz-0f0c29?style=for-the-badge&logo=instagram&logoColor=E4405F)](https://instagram.com/itzqwertz)
-[![TikTok](https://img.shields.io/badge/TikTok-qwertz__05-0f0c29?style=for-the-badge&logo=tiktok&logoColor=white)](https://tiktok.com/@qwertz_05)
-[![Discord](https://img.shields.io/badge/Discord-Message_me-0f0c29?style=for-the-badge&logo=discord&logoColor=5865F2)](https://discord.com/users/1066394549716529345)
-[![Reddit](https://img.shields.io/badge/Reddit-qwertz--afk-0f0c29?style=for-the-badge&logo=reddit&logoColor=FF4500)](https://reddit.com/user/qwertz-afk)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/qwertzzzzz/)
-
-</div>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" width="100%" />
-
-</div>
+<a href="https://x.com/qwertzbyte"><img src="https://img.shields.io/badge/X-161b22?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
+<a href="https://instagram.com/itzqwertz"><img src="https://img.shields.io/badge/Instagram-161b22?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://tiktok.com/@qwertz_05"><img src="https://img.shields.io/badge/TikTok-161b22?style=flat-square&logo=tiktok&logoColor=white" alt="TikTok" /></a>
+<a href="https://reddit.com/user/qwertz-afk"><img src="https://img.shields.io/badge/Reddit-161b22?style=flat-square&logo=reddit&logoColor=white" alt="Reddit" /></a>
+<a href="https://discord.com/users/1066394549716529345"><img src="https://img.shields.io/badge/Discord-161b22?style=flat-square&logo=discord&logoColor=white" alt="Discord" /></a>
